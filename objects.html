@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p1"></p> 
+    <p id="p2"></p>
+    <script>
+        var student={
+            name: "John",
+            age: 20,
+            grade: "A",
+            favsbj: "Literature"
+        }
+        var student2={
+            name: "Jane",
+            age: 22,
+            grade: "B",
+            favsbj: "Mathematics"
+        }
+        document.getElementById("p1").innerHTML = student.name + " is " + student.age + " years old and got grade " + student.grade + " in " + student.favsbj;
+        document.getElementById("p2").innerHTML = student2.name + " is " + student2.age + " years old and got grade " + student2.grade + " in " + student2.favsbj;
+    </script>
+</body>
+</html>
